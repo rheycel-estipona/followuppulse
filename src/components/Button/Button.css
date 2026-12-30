@@ -35,6 +35,13 @@
   color: var(--color-error);
 }
 
+/* יצירת קשר בערוץ המועדף: ירוק מלא */
+.button--contact {
+  border-color: var(--color-success);
+  background: var(--color-success);
+  color: var(--color-text-on-dark);
+}
+
 .button:disabled {
   opacity: var(--opacity-disabled);
   cursor: not-allowed;
