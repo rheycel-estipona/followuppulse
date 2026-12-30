@@ -75,6 +75,7 @@
   .sidebar {
     position: fixed;
     inset: auto 0 0;
+    z-index: var(--layer-nav);
     width: auto;
     height: auto;
     padding: var(--space-xs) var(--space-xs)
