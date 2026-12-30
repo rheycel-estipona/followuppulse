@@ -1,15 +1,30 @@
 import Button from '../components/Button/Button.jsx'
 import PageHeader from '../components/PageHeader/PageHeader.jsx'
-import { currentUser, todayLabel } from '../data/mockData.js'
+import StatCard from '../components/StatCard/StatCard.jsx'
+import { currentUser, stats, todayLabel } from '../data/mockData.js'
+import { formatCurrency } from '../utils/format.js'
+import './TodayPage.css'
 
 // \u00a0 הוא רווח שלא נשבר, כדי שבטלפון הברכה תרד לשורה הבאה בשלמותה
 const greeting = `בוקר\u00a0טוב,\u00a0${currentUser.name}`
 
 function TodayPage() {
   return (
-    <PageHeader title="היום" subtitle={`${todayLabel} · ${greeting}`}>
-      <Button to="/leads/new">+ פנייה חדשה</Button>
-    </PageHeader>
+    <>
+      <PageHeader title="היום" subtitle={`${todayLabel} · ${greeting}`}>
+        <Button to="/leads/new">+ פנייה חדשה</Button>
+      </PageHeader>
+
+      <section className="today__stats" aria-label="סיכום">
+        <StatCard value={stats.dueToday} label="פולואפים להיום" />
+        <StatCard value={stats.overdue} label="באיחור" highlight />
+        <StatCard
+          value={formatCurrency(stats.openQuotesTotal)}
+          label="בהצעות פתוחות"
+        />
+        <StatCard value={`${stats.closeRate}%`} label="אחוז סגירה החודש" />
+      </section>
+    </>
   )
 }
 
