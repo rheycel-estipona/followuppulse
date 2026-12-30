@@ -1,11 +1,11 @@
 import AppLayout from './components/AppLayout/AppLayout.jsx'
+import TodayPage from './pages/TodayPage.jsx'
 
-// תוכן זמני, כדי לראות את התפריט. בהמשך יוגדר כאן הניווט בין המסכים.
+// בינתיים מוצג תמיד מסך "היום". בהמשך יוגדר כאן הניווט בין המסכים.
 function App() {
   return (
     <AppLayout>
-      <h1>כאן יופיע המסך</h1>
-      <p>בינתיים בנוי רק התפריט.</p>
+      <TodayPage />
     </AppLayout>
   )
 }

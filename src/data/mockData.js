@@ -5,3 +5,6 @@ export const currentUser = {
   businessName: 'שיפוצי רוני',
   role: 'owner', // 'owner' = בעל העסק, 'member' = עובד
 }
+
+// תאריך קבוע, כדי שהנתונים לדוגמה ("היום", "באיחור יומיים") תמיד יתאימו לו
+export const todayLabel = 'יום שני, 21 בדצמבר'
