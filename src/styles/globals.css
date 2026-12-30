@@ -1,0 +1,130 @@
+/*
+  globals.css: מערכת העיצוב של FollowUpPulse כמשתני CSS.
+  כל ערך כאן מגיע מ-DESIGN.md ומוגדר פעם אחת בלבד.
+  ברכיבים משתמשים רק בשם, למשל: color: var(--color-primary);
+*/
+
+:root {
+  /* צבעים ראשיים */
+  --color-primary: #2e395f; /* כפתורים ראשיים, כותרות, תפריט הצד */
+  --color-secondary: #fbf8ef; /* כפתורים משניים, רקע הערות */
+  --color-accent: #d1b36f; /* זהב: רק "באיחור" ומסגרת אזור ה-AI, לא לטקסט */
+  --color-accent-soft: #fbf6e8; /* רקע אזור ה-AI */
+  --color-background: #f1e9d1; /* רקע המסכים */
+  --color-surface: #ffffff; /* כרטיסים ושדות */
+
+  /* טקסט */
+  --color-text: #1f2937;
+  --color-text-muted: #6b6455;
+  --color-text-on-dark: #ffffff; /* טקסט על כחול, ירוק ואדום */
+  --color-text-on-sidebar: #f1e9d1;
+
+  /* מצבים */
+  --color-error: #c22d2e; /* רק שגיאות וכפתור "אבודה" */
+  --color-error-soft: #fbeaea;
+  --color-success: #597d4f; /* ערוץ מועדף, "בוצע", "נסגרה" */
+
+  /* קווים */
+  --color-border: #e2d7b8;
+  --color-border-input: #d9cda9;
+  --border-width: 1px;
+  --border-width-strong: 1.5px; /* שדות וכפתורים משניים */
+  --border-width-accent: 5px; /* פס "באיחור" */
+
+  /* טיפוגרפיה */
+  --font-family: 'Heebo', Arial, sans-serif;
+  --font-size-heading: 28px;
+  --font-size-subheading: 17px;
+  --font-size-body: 16px;
+  --font-size-button: 16px;
+  --font-size-caption: 16px;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-heading: 800;
+  --line-height-tight: 1.25;
+  --line-height-body: 1.5;
+
+  /* ריווח */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  --space-2xl: 32px;
+  --space-content-block: 26px; /* ריפוד אזור התוכן, למעלה ולמטה */
+  --space-content-inline: 30px; /* ריפוד אזור התוכן, בצדדים */
+
+  /* פינות */
+  --radius-card: 14px;
+  --radius-control: 10px; /* כפתורים ושדות */
+  --radius-pill: 20px; /* תגיות וצ'יפים */
+
+  /* צללים */
+  --shadow-card: 0 1px 3px rgba(16, 42, 80, 0.06);
+  --shadow-floating: 0 6px 16px rgba(29, 78, 137, 0.35);
+
+  /* מידות */
+  --control-height: 44px;
+  --channel-button-small: 56px;
+  --sidebar-width: 220px;
+  --content-max-width: 1280px;
+  --form-max-width: 640px;
+  --opacity-disabled: 0.4;
+}
+
+/* עיצוב בסיס לכל האפליקציה */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-family);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-body);
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1 {
+  color: var(--color-primary);
+  font-size: var(--font-size-heading);
+  font-weight: var(--font-weight-heading);
+  line-height: var(--line-height-tight);
+}
+
+h2,
+h3 {
+  font-size: var(--font-size-subheading);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-tight);
+}
+
+main {
+  padding: var(--space-lg);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: var(--border-width-strong) solid var(--color-primary);
+  outline-offset: var(--space-xs);
+}
