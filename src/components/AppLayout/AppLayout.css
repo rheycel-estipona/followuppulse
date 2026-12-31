@@ -1,0 +1,19 @@
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.app-layout__content {
+  flex: 1;
+  min-width: 0;
+  max-width: var(--content-max-width);
+  padding: var(--space-content-block) var(--space-content-inline);
+}
+
+@media (max-width: 767px) {
+  .app-layout__content {
+    padding: var(--space-lg);
+    /* מקום לתפריט התחתון, כדי שלא יסתיר את סוף העמוד */
+    padding-bottom: calc(var(--bottom-nav-space) + env(safe-area-inset-bottom));
+  }
+}

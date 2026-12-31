@@ -1,0 +1,103 @@
+.sidebar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: var(--space-xl);
+  width: var(--sidebar-width);
+  height: 100vh;
+  padding: var(--space-xl) var(--space-lg);
+  background: var(--color-primary);
+  color: var(--color-text-on-sidebar);
+}
+
+.sidebar__logo {
+  padding-inline: var(--space-sm);
+  font-size: var(--font-size-logo);
+  font-weight: var(--font-weight-heading);
+  text-align: right;
+}
+
+.sidebar__nav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.sidebar__link {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  min-height: var(--control-height);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-control);
+  color: inherit;
+  font-size: var(--font-size-caption);
+  font-weight: var(--font-weight-medium);
+  text-decoration: none;
+}
+
+.sidebar__link:hover {
+  background: var(--color-sidebar-raised);
+}
+
+.sidebar__link.active {
+  background: var(--color-background);
+  color: var(--color-primary);
+  font-weight: var(--font-weight-bold);
+}
+
+.sidebar__link:focus-visible {
+  outline-color: var(--color-text-on-sidebar);
+}
+
+.sidebar__icon {
+  flex-shrink: 0;
+  width: var(--icon-size);
+  height: var(--icon-size);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: var(--icon-stroke);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.sidebar__user {
+  margin-top: auto;
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-control);
+  background: var(--color-sidebar-raised);
+}
+
+/* נייד: תפריט הצד הופך לתפריט תחתון */
+@media (max-width: 767px) {
+  .sidebar {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: var(--layer-nav);
+    width: auto;
+    height: auto;
+    padding: var(--space-xs) var(--space-xs)
+      calc(var(--space-xs) + env(safe-area-inset-bottom));
+  }
+
+  .sidebar__logo,
+  .sidebar__user {
+    display: none;
+  }
+
+  .sidebar__nav {
+    flex-direction: row;
+    gap: var(--space-xs);
+  }
+
+  .sidebar__link {
+    flex: 1;
+    flex-direction: column;
+    gap: var(--space-xs);
+    padding: var(--space-sm) var(--space-xs);
+    line-height: var(--line-height-tight);
+    text-align: center;
+  }
+}

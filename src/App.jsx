@@ -1,10 +1,12 @@
-// עמוד זמני, רק כדי לראות שהפרויקט עולה. בהמשך יוגדר כאן הניווט בין המסכים.
+import AppLayout from './components/AppLayout/AppLayout.jsx'
+import TodayPage from './pages/TodayPage.jsx'
+
+// בינתיים מוצג תמיד מסך "היום". בהמשך יוגדר כאן הניווט בין המסכים.
 function App() {
   return (
-    <main>
-      <h1>FollowUpPulse</h1>
-      <p>הפרויקט עובד. המסכים ייבנו כאן, אחד בכל פעם.</p>
-    </main>
+    <AppLayout>
+      <TodayPage />
+    </AppLayout>
   )
 }
 

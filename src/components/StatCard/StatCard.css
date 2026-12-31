@@ -1,0 +1,28 @@
+.stat-card {
+  padding: var(--space-lg);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.stat-card__value {
+  color: var(--color-primary);
+  font-size: var(--font-size-heading);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-tight);
+}
+
+.stat-card__label {
+  margin-top: var(--space-xs);
+  color: var(--color-text-muted);
+}
+
+.stat-card--highlight {
+  border-color: var(--color-accent);
+  background: var(--color-accent);
+}
+
+.stat-card--highlight .stat-card__label {
+  color: var(--color-primary);
+}

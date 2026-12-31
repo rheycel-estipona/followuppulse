@@ -1,0 +1,48 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  min-height: var(--control-height);
+  padding: var(--space-sm) var(--space-lg);
+  border: var(--border-width-strong) solid currentColor;
+  border-radius: var(--radius-control);
+  background: var(--color-surface);
+  font-size: var(--font-size-button);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-tight);
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.button--primary {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  color: var(--color-text-on-dark);
+}
+
+.button--secondary {
+  background: var(--color-secondary);
+  color: var(--color-primary);
+}
+
+.button--success {
+  color: var(--color-success);
+}
+
+.button--danger {
+  color: var(--color-error);
+}
+
+/* יצירת קשר בערוץ המועדף: ירוק מלא */
+.button--contact {
+  border-color: var(--color-success);
+  background: var(--color-success);
+  color: var(--color-text-on-dark);
+}
+
+.button:disabled {
+  opacity: var(--opacity-disabled);
+  cursor: not-allowed;
+}

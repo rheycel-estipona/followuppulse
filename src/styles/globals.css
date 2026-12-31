@@ -12,12 +12,14 @@
   --color-accent-soft: #fbf6e8; /* רקע אזור ה-AI */
   --color-background: #f1e9d1; /* רקע המסכים */
   --color-surface: #ffffff; /* כרטיסים ושדות */
+  --color-tag: #e8ebf3; /* רקע תגית רגילה */
 
   /* טקסט */
   --color-text: #1f2937;
   --color-text-muted: #6b6455;
   --color-text-on-dark: #ffffff; /* טקסט על כחול, ירוק ואדום */
   --color-text-on-sidebar: #f1e9d1;
+  --color-sidebar-raised: rgba(255, 255, 255, 0.08); /* שם המשתמש ומעבר עכבר בתפריט */
 
   /* מצבים */
   --color-error: #c22d2e; /* רק שגיאות וכפתור "אבודה" */
@@ -34,6 +36,7 @@
   /* טיפוגרפיה */
   --font-family: 'Heebo', Arial, sans-serif;
   --font-size-heading: 28px;
+  --font-size-logo: 20px;
   --font-size-subheading: 17px;
   --font-size-body: 16px;
   --font-size-button: 16px;
@@ -69,8 +72,12 @@
   --control-height: 44px;
   --channel-button-small: 56px;
   --sidebar-width: 220px;
+  --bottom-nav-space: 104px; /* מקום לתפריט התחתון בנייד */
+  --icon-size: 20px;
+  --icon-stroke: 2;
   --content-max-width: 1280px;
   --form-max-width: 640px;
+  --layer-nav: 10; /* התפריט התחתון תמיד מעל תוכן העמוד */
   --opacity-disabled: 0.4;
 }
 
